@@ -21,34 +21,42 @@ function Contact() {
             <a
               className="contact-card-value contact-email"
               href={
-                `mailto:${CONTACT.emailComercial}` +
-                `?subject=${encodeURIComponent(commercialSubject)}`
-              }
-            >
-              {CONTACT.emailComercial}
-              <span className="contact-email-tag">Principal</span>
-            </a>
-            <a
-              className="contact-card-value contact-email"
-              href={
                 `mailto:${CONTACT.email}` +
                 `?subject=${encodeURIComponent(emailSubject)}`
               }
             >
               {CONTACT.email}
+              <span className="contact-email-tag">Principal</span>
+            </a>
+            <a
+              className="contact-card-value contact-email"
+              href={
+                `mailto:${CONTACT.emailComercial}` +
+                `?subject=${encodeURIComponent(commercialSubject)}`
+              }
+            >
+              {CONTACT.emailComercial}
             </a>
           </div>
-          <a
-            className="contact-card"
-            href={CONTACT.linkedinUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-          >
+          <div className="contact-card contact-card-emails">
             <span className="contact-card-label">LINKEDIN</span>
-            <span className="contact-card-value">
+            <a
+              className="contact-card-value contact-email"
+              href={CONTACT.linkedinEmpresaUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              {CONTACT.linkedinEmpresaLabel}
+            </a>
+            <a
+              className="contact-card-value contact-email"
+              href={CONTACT.linkedinUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               {CONTACT.linkedinLabel}
-            </span>
-          </a>
+            </a>
+          </div>
           <a
             className="contact-card"
             href={whatsappLink()}
@@ -74,8 +82,8 @@ function Contact() {
           <a
             className="button-primary"
             href={
-              `mailto:${CONTACT.emailComercial}` +
-              `?subject=${encodeURIComponent(commercialSubject)}`
+              `mailto:${CONTACT.email}` +
+              `?subject=${encodeURIComponent(emailSubject)}`
             }
           >
             Enviar e-mail <span aria-hidden="true">↗</span>

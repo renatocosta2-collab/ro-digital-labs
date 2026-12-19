@@ -3,6 +3,8 @@ export const CONTACT = {
   siteLabel: 'rodigitallabs.com.br',
   email: 'contato@rodigitallabs.com.br',
   emailComercial: 'comercial.rodigitallabs@gmail.com',
+  linkedinEmpresaUrl: 'https://www.linkedin.com/company/rodigitallabs',
+  linkedinEmpresaLabel: 'company/rodigitallabs',
   linkedinUrl: 'https://www.linkedin.com/in/renato-costa-de-oliveira',
   linkedinLabel: 'in/renato-costa-de-oliveira',
   whatsappNumber: '5521997515405',
