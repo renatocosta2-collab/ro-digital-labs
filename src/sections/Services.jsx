@@ -61,7 +61,7 @@ const services = [
     ],
     ctaLabel: 'Quero organizar minha empresa',
     ctaMessage: 'Olá! Quero organizar minha empresa.',
-    tags: ['MVP', 'CRM', 'Agendamentos'],
+    tags: ['MVP', 'CRM', 'SaaS'],
   },
   {
     n: '04',

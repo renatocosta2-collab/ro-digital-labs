@@ -698,6 +698,22 @@ figure.service-art-image figcaption {
   background: #0a1728;
 }
 
+.project-card-clickable {
+  position: relative;
+  cursor: pointer;
+  transition: border-color .2s ease;
+}
+
+.project-card-clickable:hover {
+  border-color: rgba(74,202,255,.55);
+}
+
+.project-card-clickable:focus-within {
+  border-color: rgba(74,202,255,.55);
+  outline: 2px solid rgba(74,202,255,.45);
+  outline-offset: 2px;
+}
+
 .project-art {
   min-height: 280px;
   display: flex;
@@ -792,6 +808,29 @@ figure.service-art-image figcaption {
   border-radius: 30px;
   padding: 7px 13px;
   margin-top: 6px;
+}
+
+/* Botão esticado: o card inteiro abre o Assistente RO ao clicar */
+.project-card-action {
+  display: inline-block;
+  color: #4acaff;
+  font: inherit;
+  font-weight: 700;
+  background: none;
+  border: 0;
+  padding: 0;
+  margin-top: 14px;
+  cursor: pointer;
+}
+
+.project-card-action::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+}
+
+.project-card-action:focus-visible {
+  outline: none;
 }
 
 .portfolio-note {
@@ -923,11 +962,6 @@ figure.service-art-image figcaption {
 .footer strong {
   font-size: .93rem;
   letter-spacing: .1em;
-}
-
-.footer strong span {
-  font-size: .7rem;
-  color: #6aaacb;
 }
 
 .footer-inner p {

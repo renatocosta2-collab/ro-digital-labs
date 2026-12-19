@@ -13,17 +13,18 @@ import ChatPreview from './sections/ChatPreview'
 
 function App() {
   const [chatOpen, setChatOpen] = useState(false)
+  const openChat = () => setChatOpen(true)
 
   return (
     <>
       <a className="skip-link" href="#conteudo">
         Pular para o conteúdo
       </a>
-      <Header onOpenChat={() => setChatOpen(true)} />
+      <Header onOpenChat={openChat} />
       <main id="conteudo">
         <Hero />
         <Services />
-        <Portfolio />
+        <Portfolio onOpenChat={openChat} />
         <About />
         <Process />
         <Faq />

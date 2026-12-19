@@ -14,7 +14,6 @@ const projects = [
       `Experiência digital da nossa marca: seu negócio merece ser
       encontrado — sites que apresentam a empresa e facilitam pedidos
       de orçamento.`,
-    state: 'Em desenvolvimento',
   },
   {
     art: 'project-art-two',
@@ -28,7 +27,7 @@ const projects = [
       `Atendimento consultivo e qualificação comercial, para responder
       dúvidas, organizar contatos e encaminhar oportunidades —
       24 horas por dia.`,
-    state: 'Em testes',
+    opensChat: true,
   },
 ]
 
@@ -96,7 +95,7 @@ const references = [
   },
 ]
 
-function Portfolio() {
+function Portfolio({ onOpenChat }) {
   return (
     <section id="portfolio" className="site-section portfolio-section">
       <div className="section-container">
@@ -114,7 +113,14 @@ function Portfolio() {
         />
         <div className="project-grid">
           {projects.map((project) => (
-            <article className="project-card" key={project.title}>
+            <article
+              className={
+                project.opensChat
+                  ? 'project-card project-card-clickable'
+                  : 'project-card'
+              }
+              key={project.title}
+            >
               <div className={`project-art ${project.art}`}>
                 <span className="project-symbol" aria-hidden="true">
                   {project.symbol}
@@ -131,7 +137,18 @@ function Portfolio() {
                 <p className="project-type">{project.type}</p>
                 <h3>{project.title}</h3>
                 <p>{project.description}</p>
-                <span className="project-state">{project.state}</span>
+                {project.state && (
+                  <span className="project-state">{project.state}</span>
+                )}
+                {project.opensChat && (
+                  <button
+                    type="button"
+                    className="project-card-action"
+                    onClick={onOpenChat}
+                  >
+                    Abrir Assistente RO <span aria-hidden="true">↗</span>
+                  </button>
+                )}
               </div>
             </article>
           ))}
