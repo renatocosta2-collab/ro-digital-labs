@@ -21,7 +21,7 @@ const projects = [
     artLabel: 'RO / ATENDIMENTO 24H',
     artHeadline: 'Seu cliente não precisa esperar você abrir.',
     mock: ['DÚVIDAS', 'CONTATOS', 'OPORTUNIDADES'],
-    type: 'SOLUÇÃO EM EVOLUÇÃO',
+    type: 'ATENDIMENTO 24H',
     title: 'RO Assistente Virtual',
     description:
       `Atendimento consultivo e qualificação comercial, para responder
@@ -198,8 +198,8 @@ function Portfolio({ onOpenChat }) {
           ))}
         </div>
         <p className="portfolio-note">
-          Projetos e soluções em evolução. Demonstrações adicionais serão
-          publicadas após validação.
+          Projetos e soluções da RO Digital Labs. Novas demonstrações
+          entram conforme novos projetos são entregues.
         </p>
       </div>
     </section>
